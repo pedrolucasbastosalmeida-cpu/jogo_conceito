@@ -1,2 +1,5 @@
 1.trama principal
 2.personagens
+storyboard 
+desing de som
+level desing 
